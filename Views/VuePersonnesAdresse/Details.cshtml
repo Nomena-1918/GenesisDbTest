@@ -1,0 +1,107 @@
+@model VuePersonnesAdresseViewModel
+@{
+    ViewData["Title"] = "VuePersonnesAdresse Details";
+    var previousUrl = Context.Request.Headers["Referer"].ToString();
+    if (string.IsNullOrEmpty(previousUrl))
+    {
+        previousUrl = "/";
+    }
+}
+
+@using GenesisDb.Utils
+<div class="header">
+    <h1 class="page-title">VuePersonnesAdresse / <span class="page-type"><span class="page-action"
+                data-i18n="details"></span></span></h1>
+    <a href="@previousUrl" class="btn btn-primary btn-md">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+        </svg>
+        <p data-i18n="back_list"></p>
+    </a>
+</div>
+
+<form class="form">
+    <div class="form-group">
+        <label for="idPersonne">idPersonne</label>
+        <div class="info">
+
+            
+            <p>@Model.VuePersonnesAdresse.IdPersonne</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="nom">nom</label>
+        <div class="info">
+
+            
+            <p>@Model.VuePersonnesAdresse.Nom</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="prenom">prenom</label>
+        <div class="info">
+
+            
+            <p>@Model.VuePersonnesAdresse.Prenom</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="idAdresse">idAdresse</label>
+        <div class="info">
+
+            
+            <p>@Model.VuePersonnesAdresse.IdAdresse</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="rue">rue</label>
+        <div class="info">
+
+            
+            <p>@Model.VuePersonnesAdresse.Rue</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="ville">ville</label>
+        <div class="info">
+
+            
+            <p>@Model.VuePersonnesAdresse.Ville</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="codePostal">codePostal</label>
+        <div class="info">
+
+            
+            <p>@Model.VuePersonnesAdresse.CodePostal</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="latitude">latitude</label>
+        <div class="info">
+
+            
+            <p>@Model.VuePersonnesAdresse.Latitude</p>
+            
+
+        </div>
+    </div>
+
+    
+</form>
+

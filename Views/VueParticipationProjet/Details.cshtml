@@ -1,0 +1,117 @@
+@model VueParticipationProjetViewModel
+@{
+    ViewData["Title"] = "VueParticipationProjet Details";
+    var previousUrl = Context.Request.Headers["Referer"].ToString();
+    if (string.IsNullOrEmpty(previousUrl))
+    {
+        previousUrl = "/";
+    }
+}
+
+@using GenesisDb.Utils
+<div class="header">
+    <h1 class="page-title">VueParticipationProjet / <span class="page-type"><span class="page-action"
+                data-i18n="details"></span></span></h1>
+    <a href="@previousUrl" class="btn btn-primary btn-md">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+        </svg>
+        <p data-i18n="back_list"></p>
+    </a>
+</div>
+
+<form class="form">
+    <div class="form-group">
+        <label for="idPersonne">idPersonne</label>
+        <div class="info">
+
+            
+            <p>@Model.VueParticipationProjet.IdPersonne</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="nom">nom</label>
+        <div class="info">
+
+            
+            <p>@Model.VueParticipationProjet.Nom</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="prenom">prenom</label>
+        <div class="info">
+
+            
+            <p>@Model.VueParticipationProjet.Prenom</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="idProjet">idProjet</label>
+        <div class="info">
+
+            
+            <p>@Model.VueParticipationProjet.IdProjet</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="nomProjet">nomProjet</label>
+        <div class="info">
+
+            
+            <p>@Model.VueParticipationProjet.NomProjet</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="dateDebut">dateDebut</label>
+        <div class="info">
+
+            
+            <p>@Model.VueParticipationProjet.DateDebut</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="budgetEstime">budgetEstime</label>
+        <div class="info">
+
+            
+            <p>@Model.VueParticipationProjet.BudgetEstime</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="roleDansProjet">roleDansProjet</label>
+        <div class="info">
+
+            
+            <p>@Model.VueParticipationProjet.RoleDansProjet</p>
+            
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="dateInscription">dateInscription</label>
+        <div class="info">
+
+            
+            <p>@Model.VueParticipationProjet.DateInscription</p>
+            
+
+        </div>
+    </div>
+
+    
+</form>
+
